@@ -445,7 +445,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
 .feature {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  align-items: end;
+  align-items: start;
   gap: clamp(1.5rem, 4vw, 4rem);
   padding: clamp(2rem, 4vw, 3.4rem) 0;
   border-top: 1px solid var(--rule-soft);
@@ -456,6 +456,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   width: 100%;
   transition: transform 1.2s var(--ease), opacity .6s;
 }
+.feature__body { padding-top: .2rem; }
 .feature:hover .feature__media img { transform: scale(1.015); }
 .feature__body { grid-column: 9 / span 4; padding-bottom: .4rem; }
 .feature__no {
@@ -761,6 +762,8 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   line-height: 1.95;
 }
 .poem--textonly .poem__body { grid-column: 1 / span 12; }
+.poem--bare .poem__body h2 { margin-bottom: 0; }
+.poem--bare { padding: clamp(1.4rem, 2.6vw, 2rem) 0; }
 
 /* ------------------------------------------------------------------- about */
 
