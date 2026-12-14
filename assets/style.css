@@ -801,6 +801,11 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
 .poem--empty h2 span { margin-top: 0; font-size: .58rem; }
 .poem--bare .poem__body h2 { margin-bottom: 0; }
 .poem--bare { padding: clamp(1.4rem, 2.6vw, 2rem) 0; }
+.poem--brief { padding: clamp(1.4rem, 2.4vw, 2rem) 0; align-items: center; }
+.poem--brief .poem__media { grid-column: 1 / span 3; }
+.poem--brief .poem__media img { max-width: 200px; }
+.poem--brief .poem__body { grid-column: 4 / span 5; }
+.poem--brief .poem__body h2 { margin-bottom: 0; font-size: 1.05rem; }
 
 /* ------------------------------------------------------------------- about */
 
