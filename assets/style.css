@@ -668,6 +668,18 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
 .fold[open] > summary::after { transform: rotate(45deg); }
 .fold .fold__body { margin-top: 1.6rem; }
 
+.intro-grid {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: clamp(1.2rem, 2.6vw, 2rem);
+  align-items: start;
+}
+.intro-grid__media img {
+  width: 100%;
+  border: 1px solid rgba(20, 20, 20, .07);
+  background: var(--paper-2);
+}
+
 .byline {
   font-size: .72rem;
   letter-spacing: .1em;
@@ -1089,6 +1101,9 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   .series-list .t { grid-area: t; }
   .series-list .m { grid-area: m; font-size: .62rem; letter-spacing: .12em; }
   .series-list .th { grid-area: th; width: 3.6rem; }
+
+  .intro-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .intro-grid__media img { max-width: 220px; }
 
   .poem { grid-template-columns: 1fr; gap: 1.4rem; }
   .poem__media, .poem__body { grid-column: 1 / -1; }
