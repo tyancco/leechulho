@@ -27,8 +27,10 @@
   if (btn && drawer) {
     var setDrawer = function (open) {
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
       drawer.setAttribute('data-open', open ? 'true' : 'false');
       doc.body.setAttribute('data-locked', open ? 'true' : 'false');
+      doc.body.classList.toggle('drawer-open', open);
       if (open) {
         var first = drawer.querySelector('a');
         if (first) first.focus({ preventScroll: true });

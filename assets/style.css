@@ -261,6 +261,17 @@ h1, h2, h3, h4 {
 .drawer__foot a { font-family: var(--sans); font-size: .78rem; border: 0; padding: 0; display: inline; }
 
 body[data-locked="true"] { overflow: hidden; }
+body.drawer-open .site-header {
+  background: var(--paper);
+  border-bottom-color: transparent;
+  color: var(--ink);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+body.drawer-open .site-header .brand em,
+body.drawer-open .site-header .nav a,
+body.drawer-open .site-header .menu-btn { color: var(--muted); }
+body.drawer-open .site-header .brand { color: var(--ink); }
 
 /* header over the dark cover */
 
@@ -807,14 +818,14 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   gap: 1.6rem 2.4rem;
   padding: clamp(2rem, 4vw, 3rem) 0;
 }
-.fact dt {
+.facts dt {
   font-size: .64rem;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-bottom: .5rem;
+  margin: 0 0 .5rem;
 }
-.fact dd {
+.facts dd {
   margin: 0;
   font-family: var(--serif);
   font-size: .95rem;
@@ -826,7 +837,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   padding: clamp(2rem, 5vw, 4rem) 0 clamp(1rem, 3vw, 2rem);
 }
 .plate-mark img {
-  width: min(680px, 100%);
+  width: min(480px, 78%);
   margin-inline: auto;
   mix-blend-mode: multiply;
 }
@@ -849,7 +860,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   padding: 1.15rem 0;
   border-bottom: 1px solid var(--rule-soft);
 }
-.contact-list div:first-child { border-top: 1px solid var(--rule); }
+.contact-list div:last-child { border-bottom: 0; }
 .contact-list dt {
   font-size: .64rem;
   letter-spacing: .22em;
@@ -1063,12 +1074,18 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   .plates--three { columns: 1; }
 
   .series-list a {
-    grid-template-columns: 2rem minmax(0, 1fr) 3.4rem;
-    gap: .6rem 1rem;
+    grid-template-columns: 1.6rem minmax(0, 1fr) 3.6rem;
+    grid-template-areas:
+      "n t th"
+      "n m th";
+    gap: .2rem .9rem;
     padding: 1rem 0;
+    align-items: center;
   }
-  .series-list .m { display: none; }
-  .series-list .th { width: 3.4rem; }
+  .series-list .n { grid-area: n; align-self: start; padding-top: .35rem; }
+  .series-list .t { grid-area: t; }
+  .series-list .m { grid-area: m; font-size: .62rem; letter-spacing: .12em; }
+  .series-list .th { grid-area: th; width: 3.6rem; }
 
   .poem { grid-template-columns: 1fr; gap: 1.4rem; }
   .poem__media, .poem__body { grid-column: 1 / -1; }
