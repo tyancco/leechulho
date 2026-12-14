@@ -465,6 +465,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
 .feature__media { grid-column: 1 / span 7; overflow: hidden; background: var(--paper-2); }
 .feature__media img {
   width: 100%;
+  border: 1px solid rgba(20, 20, 20, .07);
   transition: transform 1.2s var(--ease), opacity .6s;
 }
 .feature__body { padding-top: .2rem; }
@@ -700,6 +701,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
 .plate__btn img {
   width: 100%;
   background: var(--paper-2);
+  border: 1px solid rgba(20, 20, 20, .07);
 }
 .js .plate__btn img {
   opacity: 0;
@@ -742,6 +744,7 @@ body[data-cover] .site-header.is-scrolled .menu-btn { color: var(--ink); }
   width: 100%;
   max-width: 330px;
   background: var(--paper-2);
+  border: 1px solid rgba(20, 20, 20, .07);
 }
 .poem__body { grid-column: 7 / span 6; }
 .poem__body h2 {
